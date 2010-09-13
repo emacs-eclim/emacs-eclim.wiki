@@ -1,0 +1,1 @@
+Beside Ant you can now run maven life-cycle phases or call a specific goal. This works in all your project files, as long as emacs-eclim recognizes the eclipse project file. To run a maven phase just call eclim-maven-lifecycle-phase-run or eclim-maven-run to enter the name of a goal.
