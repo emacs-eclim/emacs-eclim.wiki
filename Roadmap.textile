@@ -1,0 +1,13 @@
+This page summarizes where this project is heading to. If you have suggestions or feature requests, you would like to see in future releases, feel free to send me a message on github or email me.
+
+h2. 0.1
+
+Emacs eclim hasn't been released in a stable form yet. As soon as we got the main features ready, we will start making releases as the project evolves. The following things are planned to be in the first release:
+
+* Java code completion
+** emacs completion
+** company-mode support
+** auto-complete support
+* Basic project management
+* Basic ant integration (run targets)
+* Basic maven integration (run life-cycle phases and goals)
