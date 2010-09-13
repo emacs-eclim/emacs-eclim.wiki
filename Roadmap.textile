@@ -15,9 +15,9 @@ Emacs eclim hasn't been released in a stable form yet. As soon as we got the mai
 ** %{color:blue}method references%
 ** %{color:red}method signatures%
 * *Project management*
-** %{color:green}create new projects%
+** %{color:green}create / delete - projects%
 ** %{color:green}import existing projects%
-** %{color:green}open / close / delete / update created projects%
+** %{color:green}open / close / update - created projects%
 ** %{color:green}eclim project buffer%
 * *Build java projects*
 ** %{color:green}run ant targets%
