@@ -4,10 +4,13 @@ h2. 0.1
 
 Emacs eclim hasn't been released in a stable form yet. As soon as we got the main features ready, we will start making releases as the project evolves. The following things are planned to be in the first release:
 
+* %{color:red}JDK management%
 * Java code completion
-** emacs completion
-** company-mode support
-** auto-complete support
-* Basic project management
-* Basic ant integration (run targets)
-* Basic maven integration (run life-cycle phases and goals)
+** %{color:green}emacs completion%
+** %{color:blue}company-mode support%
+** %{color:red}auto-complete support%
+* %{color:green}Basic project management%
+* %{color:green}Basic ant integration (run targets)%
+* %{color:green}Basic maven integration (run life-cycle phases and goals)%
+
+|{color:red}.TODO |{color:blue}.IN PROGRESS |{color:green}.DONE|
