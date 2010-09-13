@@ -11,6 +11,7 @@ Emacs eclim hasn't been released in a stable form yet. As soon as we got the mai
 ** %{color:red}auto-complete support%
 * *Java code browsing*
 ** %{color:green}class hierarchy%
+** %{color:green}visit class at point%
 ** %{color:blue}method references%
 ** %{color:red}method signatures%
 * *Project management*
