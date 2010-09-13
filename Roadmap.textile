@@ -8,7 +8,7 @@ Emacs eclim hasn't been released in a stable form yet. As soon as we got the mai
 * *Java code completion*
 ** %{color:green}emacs completion%
 ** %{color:blue}company-mode support%
-** %{color:red}auto-complete support%
+** %{color:blue}auto-complete support _(part of auto-complete distribution provided by m2ym)_%
 * *Java code browsing*
 ** %{color:green}class hierarchy%
 ** %{color:green}visit class at point%
