@@ -1,0 +1,1 @@
+You can display a list of the current errors and warnings in the current project by calling @eclim-problems@. In the problems list you can switch between displaying only errors or errors/warnings by pressing "e" and "w" respectively, or jump to the source code for the current problem by pressing RET. Press "g" to refresh the display.
