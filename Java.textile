@@ -1,3 +1,11 @@
-# Code completion
-# Refactoring
-# Browsing
+h2. Code completion
+
+h2. Refactoring
+
+h2. Browsing
+
+A key to productive java development is the ability to browse java source code effectively. Eclim provides a set of features to achieve that goal.
+
+h3. Class hierarchy
+
+You can display a hierarchy tree for the current java class you are editing. This tree contains all superclasses and the implemented interfaces.
