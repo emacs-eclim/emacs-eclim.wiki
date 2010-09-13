@@ -1,6 +1,18 @@
 h2. Code completion
 
+h3. Emacs Completion
+
+h3. Company Mode Backend
+
+h3. Auto-Complete Source
+
+I'm in contact with the maintainer of auto-complete.el. He seems to be interested in emacs-eclim and we are working on a usable source for auto-complete.
+
 h2. Refactoring
+
+refactoring is crucial for effective Java development. Eclim however has currently only very basic refactoring support.
+
+h3. Rename
 
 h2. Browsing
 
@@ -9,3 +21,12 @@ A key to productive java development is the ability to browse java source code e
 h3. Class hierarchy
 
 You can display a hierarchy tree for the current java class you are editing. This tree contains all superclasses and the implemented interfaces.
+To display the hierarchy tree for the class in the current buffer run @M-x eclim-java-hierarchy RET@. This function is bound to @C-c C-e h@ by default.
+
+h3. Types
+
+With emacs-eclim you can instantly browse any given type by it's name. The function @emacs-java-find-type@, which is bound to @C-c C-e f t@ by default will perform a lookup on any specified class name. By default the search pattern will contain the class name under the cursor and if there is none the currently editing class.
+
+h3. References
+
+To display the method references in the current project, you need to move the cursor on a given method definition and call @M-x eclim-java-find-references@. This will display all results in a grep like buffer. The function is bound to @C-c C-e f r@ by default.
