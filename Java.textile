@@ -1,12 +1,12 @@
-h2. Code completion
+h2. Source Code
 
-h3. Emacs Completion
+h3. Imports
 
-h3. Company Mode Backend
+Emacs eclim allows you to use the import capabilities from Eclipse. When you call @emacs-eclim-import-missing@ the needed imports will be added automatically. If there are multiple classes with the same name, you can choose the right one from a provided list. 
 
-h3. Auto-Complete Source
+h3. Implement and override Methods
 
-I'm in contact with the maintainer of auto-complete.el. He seems to be interested in emacs-eclim and we are working on a usable source for auto-complete.
+With eclim you can easily choose the method you want to implement or override from a list. Just call @eclim-java-implement@ to get a list of available method scaffolds.
 
 h2. Refactoring
 
