@@ -1,3 +1,0 @@
-Welcome to the emacs-eclim wiki!
-
-This is so awsome
