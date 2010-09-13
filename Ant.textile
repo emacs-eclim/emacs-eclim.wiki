@@ -1,0 +1,1 @@
+You can use the function @eclim-ant-run@ to execute a given ant target from the current project. Be aware that emacs-eclim needs to be able to locate your build.xml file. You can use the @eclim-ant-directory@ variable or overwrite the @eclim--ant-buildfile-name@ function to customize how eclim locates your main buildfile.
