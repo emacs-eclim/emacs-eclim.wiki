@@ -2,6 +2,8 @@ This page summarizes where this project is heading to. If you have suggestions o
 
 h2. 0.1
 
+hej hopp
+
 Emacs eclim hasn't been released in a stable form yet. As soon as we got the main features ready, we will start making releases as the project evolves. The following things are planned to be in the first release:
 
 * %{color:red}JDK management%
