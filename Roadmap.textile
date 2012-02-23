@@ -1,26 +1,64 @@
-This page summarizes where this project is heading to. If you have suggestions or feature requests, you would like to see in future releases, feel free to send me a message on github or email me.
+This page summarizes where this project is heading to. If you have suggestions or feature requests, you would like to see in future releases, feel free to either send "senny":https://github.com/senny or "fred-o":https://github.com/fred-o a message on github, or open an issue in the tracker.
 
-h2. 0.1
+h2. Release 0.1
 
-Emacs eclim hasn't been released in a stable form yet. As soon as we got the main features ready, we will start making releases as the project evolves. The following things are planned to be in the first release:
+Though emacs-eclim hasn't had an official stable release yet, it is already quite usable for day-to-day (java) work. However, the project has now matured enough that we should soon make a baseline stable release.
 
-* %{color:red}JDK management%
-* *Java code completion*
-** %{color:green}emacs completion%
-** %{color:blue}company-mode support%
-** %{color:blue}auto-complete support _(part of auto-complete distribution provided by m2ym)_%
-* *Java code browsing*
-** %{color:green}class hierarchy%
-** %{color:green}visit class at point%
-** %{color:blue}method references%
-** %{color:red}method signatures%
+h3. What's working right now
+
 * *Project management*
-** %{color:green}create / delete - projects%
-** %{color:green}import existing projects%
-** %{color:green}open / close / update - created projects%
-** %{color:green}eclim project buffer%
-* *Build java projects*
-** %{color:green}run ant targets%
-** %{color:green}run maven life-cycle phases and goals%
+** create / delete - projects
+** import existing projects
+** open / close / update - created projects
+** eclim project buffer
+* *Java code completion*
+** emacs completion
+** company-mode support
+** auto-complete support
+* *Java code browsing*
+** class hierarchy
+** visit class at point
+** find method/variable/class references
+** find method/variable/class declaration
+* *Errors in java code*
+** list errors and warnings in the error buffer
+** the ability to render the eclim errors list into a proper emacs errors buffer
+** highlighting of errors/warnings in code
+* *Handling java imports*
+** import missing classes
+** remove unused import statements
 
-|{color:red}.TODO |{color:blue}.IN PROGRESS |{color:green}.DONE|
+h3. What's missing
+
+?
+
+h2. Release 0.2
+
+As noted in "Issue #29":https://github.com/senny/emacs-eclim/issues/29, eclim will move to JSON as its response format, which requires some work to emacs-eclim. There is currently a "development branch":https://github.com/fred-o/emacs-eclim/tree/json up. Contributions are welcome.
+
+h2. Further work
+
+Work on emacs-eclim has generally followed the principle of scratching one's itch, i.e. focusing on the features that the authors needed for daily work. This means that there are several areas that are outright missing from the implementation:
+
+h3. Better documentation
+
+Setting up eclim and emacs is not rocket science, but not exactly foolproof either. We need better documentation in this wiki and in the code. It would also be great if there was a help screen displayed in emacs assisting the user with setup, if for example the eclim installation cannot be found.
+
+h3. Ant support
+
+It would be nice to be able to run ant targets from inside emacs, although other plugins might accomplish this better.
+
+h3. Maven support
+
+The ability to execute maven goals from inside emacs. As with the Ant support, there might be other plugins that does this better.
+
+h3. Support for other languages
+
+Since both eclipse and eclim supports other languages than Java, we should be able to add support for:
+
+* Ruby
+* Python
+* XML (nxml-mode is great, but does not handle things like multiple schemas in the same document)
+* C/C++
+
+h3. JDK management
