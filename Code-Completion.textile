@@ -1,7 +1,7 @@
 You have two possibilities to use the eclipse code completion mechanism inside emacs.
 
 # standard completion using the emacs @*completion* buffer@
-   to start the completion, call @eclim-emacs-complete@. This
+   to start the completion, call @eclim-complete@. This
    is bound to M-TAB by default.
 # company-mode backend called: @company-emacs-eclim@
    To activate this backend, replace @company-eclim@ with
