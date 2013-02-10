@@ -2,7 +2,7 @@ h2. Source Code
 
 h3. Imports
 
-Emacs eclim allows you to use the import capabilities from Eclipse. When you call @emacs-eclim-import-missing@ the needed imports will be added automatically. If there are multiple classes with the same name, you can choose the right one from a provided list. 
+Emacs eclim allows you to use the import capabilities from Eclipse. When you call @eclim-java-import-organize@ the needed imports will be added automatically. If there are multiple classes with the same name, you can choose the right one from a provided list. 
 
 h3. Implement and override Methods
 
