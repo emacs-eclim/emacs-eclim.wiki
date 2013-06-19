@@ -25,7 +25,7 @@ To display the hierarchy tree for the class in the current buffer run @M-x eclim
 
 h3. Types
 
-With emacs-eclim you can instantly browse any given type by it's name. The function @emacs-java-find-type@, which is bound to @C-c C-e f t@ by default will perform a lookup on any specified class name. By default the search pattern will contain the class name under the cursor and if there is none the currently editing class.
+With emacs-eclim you can instantly browse any given type by it's name. The function @eclim-java-find-type@, which is bound to @C-c C-e f t@ by default will perform a lookup on any specified class name. By default the search pattern will contain the class name under the cursor and if there is none the currently editing class.
 
 h3. References
 
