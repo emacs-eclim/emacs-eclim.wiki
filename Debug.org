@@ -11,8 +11,8 @@ will show on side buffer with code loaded in the corresponding line. While debug
 standard =jdb= commands. For this consult =help= in console itself which
 will yield all available options. Instead of standard =jdb= commands =gud= have also each own commands 
 for controlling debug flow debug console or from sourcecode buffers as well. There are two additional advantages that =gud= commands have over standard =jdb=:
-* using =gud= commands you can work with other debuggers as well e.g. =gdb=
-* you can bind keys to call =gud= commands
+- using =gud= commands you can work with other debuggers as well e.g. =gdb=
+- you can bind keys to call =gud= commands
 
 
 * Installation
