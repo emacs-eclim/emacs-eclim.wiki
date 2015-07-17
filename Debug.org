@@ -7,10 +7,12 @@ To provide debugging support =emacs-eclim= uses [[https://docs.oracle.com/javase
 For now support is very basic and it's limited to debugging test files or attaching
 debugger to already running process. For each debugging session =eclim= will set
 =sourcepath= with all dependencies that are present in workspace. Stepping through code
-will show on side buffer with code loaded in the corresponding line. Interactions during
-session might go using standard =jdb= console. For this consult =help= in console itself which
-will yield all available options. =gud= gives also support for controlling debug flow from
-sourcecode buffers as well.
+will show on side buffer with code loaded in the corresponding line. While debugging you can use
+standard =jdb= commands. For this consult =help= in console itself which
+will yield all available options. Instead of standard =jdb= commands =gud= have also each own commands 
+for controlling debug flow debug console or from sourcecode buffers as well. There are two additional advantages that =gud= commands have over standard =jdb=:
+* using =gud= commands you can work with other debuggers as well e.g. =gdb=
+* you can bind keys to call =gud= commands
 
 
 * Installation
