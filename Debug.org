@@ -11,7 +11,7 @@ debugger to already running process. For each debugging session =eclim= will set
 =sourcepath= with all dependencies that are present in workspace. Stepping through code
 will show on side buffer with code loaded in the corresponding line. While debugging you can use
 standard =jdb= commands. For this consult =help= in console itself which
-will yield all available options. Additionally to =jdb= commands to control debug flow you can use =gud= commands as well. =gud= commands can be used from debug console or directly from sourcecode of the application. There are two additional advantages that =gud= commands have over standard =jdb=:
+will yield all available options. In addition to =jdb= commands to control debug flow you can use =gud= commands as well. =gud= commands can be used from debug console or directly from sourcecode of the application. There are two additional advantages that =gud= commands have over standard =jdb=:
 - you can use =gud= commands to control other debuggers as well e.g. =gdb=
 - you can bind keys to call =gud= commands
 
