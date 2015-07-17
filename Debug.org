@@ -1,5 +1,6 @@
 #+TITLE: Debugging
 #+OPTIONS: toc:2
+#+TOC: headlines 2
 
 * Description
 Beware that this page describes not yet merged feature. Check this [[https://github.com/senny/emacs-eclim/pull/210z][PR]] for status.
