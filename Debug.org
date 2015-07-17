@@ -53,12 +53,8 @@ by ~M-x~ or from menu.
 *** Starting debug session
 Currently there are just two different functions to start debug session.
 
-- ~eclim-debug-attach~ :: will read project for current buffer and identify all present
-dependencies in workspace and attach debugger to currently running process on port defined
-by user.
-- =eclim-debug-test= :: will try to recognize what kind of test framework is used and act
-accordingly. Currently best supported test framework is =junit=. =testng= support is
-possible for =maven= projects.
+- ~eclim-debug-attach~ :: will read project for current buffer and identify all present dependencies in workspace and attach debugger to currently running process on port defined by user.
+- =eclim-debug-test= :: will try to recognize what kind of test framework is used and act accordingly. Currently best supported test framework is =junit=. =testng= support is possible for =maven= projects.
 
 
 *** Key bindings
