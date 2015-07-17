@@ -8,10 +8,10 @@ Beware that this page describes not yet merged feature. Check this [[https://git
 To provide debugging support =emacs-eclim= uses [[https://docs.oracle.com/javase/8/docs/technotes/tools/unix/jdb.html][jdb]], [[https://www.gnu.org/software/emacs/manual/html_node/emacs/Debuggers.html#Debuggers][gud]] and =eclim=.
 For now support is very basic and it's limited to debugging test files or attaching
 debugger to already running process. For each debugging session =eclim= will set
-=sourcepath= with all dependencies that are present in workspace. Stepping through code
-will show on side buffer with code loaded in the corresponding line. While debugging you can use
+=sourcepath= with all dependencies that are present in the workspace. Stepping through code
+will show buffer on the side with code loaded in the corresponding line. While debugging you can use
 standard =jdb= commands. For this consult =help= in console itself which
-will yield all available options. Instead of standard =jdb= commands =gud= have also each own commands 
+will yield all available options. Instead of standard =jdb= commands =gud= has also own commands 
 for controlling debug flow debug console or from sourcecode buffers as well. There are two additional advantages that =gud= commands have over standard =jdb=:
 - you can use =gud= commands to control other debuggers as well e.g. =gdb=
 - you can bind keys to call =gud= commands
@@ -24,7 +24,7 @@ for controlling debug flow debug console or from sourcecode buffers as well. The
 * GUD console window
 ** Usage
 Right after debugger have started you can already interact with it without executing debugged
-program. This is right moment to call =help= and see what options are available in =jdb=.
+program. This is the right moment to call =help= and see what options are available in =jdb=.
 Basic commands that will get you started:
 - ~run~ :: to run program
 - ~stop at fully.qualified.name.of.Class:line~ :: to set breakpoint on line
@@ -53,7 +53,7 @@ by ~M-x~ or from menu.
 
 ** Java-mode
 *** Starting debug session
-Currently there are just two different functions to start debug session.
+Currently there are only two functions to start debug session.
 
 - ~eclim-debug-attach~ :: will read project for current buffer and identify all present dependencies in workspace and attach debugger to currently running process on port defined by user.
 - =eclim-debug-test= :: will try to recognize what kind of test framework is used and act accordingly. Currently best supported test framework is =junit=. =testng= support is possible for =maven= projects.
