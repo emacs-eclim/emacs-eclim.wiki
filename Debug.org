@@ -21,14 +21,14 @@ sourcecode buffers as well.
 Right after debugger have started you can already interact with it without executing debugged
 program. This is right moment to call =help= and see what options are available in =jdb=.
 Basic commands that will get you started:
-- ~run~ - to run program
-- breakpoints:
-  - ~stop at fully.qualified.name.of.Class:line~ - to set breakpoint on line
-  - ~stop in fully.qualified.name.of.Class.methodName~ - to set breakpoint for method
-- ~locals~ - to show local variables
-- ~next~ - step one line
-- ~cont~ - continue executing the program
-- ~list~ - print current place in sources
+- ~run~ :: to run program
+- ~stop at fully.qualified.name.of.Class:line~ :: to set breakpoint on line
+- ~stop in fully.qualified.name.of.Class.methodName~ :: to set breakpoint for method
+- ~locals~ :: to show local variables
+- ~next~ :: step one line
+- ~cont~ :: continue executing the program
+- ~list~ :: print current place in sources
+
 
 Additionally =gud= provides set of functions that can be called in standard =emacs= way
 by ~M-x~ or from menu.
