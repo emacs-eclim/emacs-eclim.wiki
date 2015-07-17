@@ -2,7 +2,7 @@
 
 * Description
 Beware that this page describes not yet merged feature. Check this [[https://github.com/senny/emacs-eclim/pull/210z][PR]] for status.
-To provide debugging support =emacs-eclim= uses [[https://docs.oracle.com/javase/8/docs/technotes/tools/unix/jdb.html][=jdb=]], [[https://www.gnu.org/software/emacs/manual/html_node/emacs/Debuggers.html#Debuggers][=gud=]] and =eclim=.
+To provide debugging support =emacs-eclim= uses [[https://docs.oracle.com/javase/8/docs/technotes/tools/unix/jdb.html][jdb]], [[https://www.gnu.org/software/emacs/manual/html_node/emacs/Debuggers.html#Debuggers][gud]] and =eclim=.
 For now support is very basic and it's limited to debugging test files or attaching
 debugger to already running process. For each debugging session =eclim= will set
 =sourcepath= with all dependencies that are present in workspace. Stepping through code
