@@ -10,8 +10,6 @@ If you are going to choose `semantic` to perform the outline mode, then it's bes
 
 Now you are able to call `semantic-complete-jump-local` to jump to definitions within the file (By default, it's bind to `C-c , j`. Also if you are using `helm` you are able to call `helm-semantic` for a nicer presentation.
 
-**Note**: For spacemacs users you are able to do `SPC s l` to call `spacemacs/jump-in-buffer`. This will provide the same functionality.
-
 ## Imenu
 
 To use `imenu` you can simply call it from your buffer `M-x imenu`. If you are using `helm` you are able to call `helm-imenu` for a nicer presentation.
