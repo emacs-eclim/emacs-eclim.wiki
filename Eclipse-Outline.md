@@ -17,3 +17,7 @@ Now you are able to call `semantic-complete-jump-local` to jump to definitions w
 To use `imenu` you can simply call it from your buffer `M-x imenu`. If you are using `helm` you are able to call `helm-imenu` for a nicer presentation.
 
 **Note**: If you want a dedicated buffer for displaying the definitions using `imenu`, then it may be worth while to check out [imenu-list](https://github.com/bmag/imenu-list)
+
+## Spacemacs
+
+Spacemacs users are able to do `SPC s l` to call `spacemacs/jump-in-buffer`. This will call either `semantic` or `imenu`, which depends on whether `semantic` layer is on or off. 
