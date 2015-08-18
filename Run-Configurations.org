@@ -2,7 +2,6 @@
 #+TITLE: Run configurations
 
 * Description
-  Be aware. It's not yet merged. Check this [[https://github.com/senny/emacs-eclim/pull/221][PR]] for the status  .
   Modern IDEs have run configurations which are a way to tell IDE how to run your project.
   Eclim have also run configurations. They are simple text files with elisp structure that
   describe how the project should be run. To run your project =emacs-eclim= uses =java= or
